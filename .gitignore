@@ -1,0 +1,15 @@
+*.class
+bin/
+out/
+target/
+
+.idea/
+.vscode/
+*.iml
+.settings/
+.classpath
+.project
+
+build/
+dist/
+nbproject/private/
