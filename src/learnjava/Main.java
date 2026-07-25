@@ -3,6 +3,8 @@ package learnjava;
 import java.util.Scanner;
 import week03.Week03Menu;
 import week04.Week04Menu;
+import week05.Week05Menu;
+//import week06.Week06Menu;
 
 public class Main {
     public static void main(String[] args) {
@@ -14,6 +16,7 @@ public class Main {
             System.out.println("==================================");
             System.out.println("3. Week 3");
             System.out.println("4. Week 4");
+            System.out.println("5. Week 5");
             System.out.println("0. Exit Program");
             System.out.print("Select a Week: ");
             
@@ -27,10 +30,14 @@ public class Main {
                     Week04Menu.showMenu(scanner); 
                     break;
                     
-                // case 5:
-                //     Week05Menu.showMenu(scanner);
-                //     break;
-                    
+                case 5:
+                    Week05Menu.showMenu(scanner);
+                    break;
+                /*
+                case 6:
+                    Week05Menu.showMenu(scanner);
+                break;
+                */
                 case 0:
                     System.out.println("Thank you! Exiting program...");
                     scanner.close();
